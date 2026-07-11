@@ -7,6 +7,5 @@ chmod +x /usr/local/bin/wstunnel
 # تشغيل سيرفر الـ SSH في الخلفية
 /usr/sbin/sshd
 
-# تشغيل الـ WebSocket والاقتران بالمنفذ المتغير لغوغل كلاود $PORT
-wstunnel -server ws://0.0.0.0:$PORT -restrictTo=127.0.0.1:22
-
+# تشغيل الـ WebSocket وثبيته على منفذ 8080 تماماً كما تطلبه غوغل عندك
+wstunnel -server ws://0.0.0.0:8080 -restrictTo=127.0.0.1:22
