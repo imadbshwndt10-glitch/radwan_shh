@@ -6,5 +6,4 @@ RUN sed -i 's/#AllowTcpForwarding yes/AllowTcpForwarding yes/g' /etc/ssh/sshd_co
 RUN adduser -D -s /bin/bash Radwan && echo "Radwan:Mo7a" | chpasswd
 COPY start.sh /start.sh
 RUN chmod +x /start.sh
-EXPOSE 8080
-CMD ["/bin/bash", "/start.sh"]
+ENTRYPOINT ["/bin/bash", "/start.sh"]
